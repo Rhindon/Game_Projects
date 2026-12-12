@@ -6,13 +6,21 @@
 
 *A personal challenge to recreate a classic mini-game and see a development project through to completion.*
 
-## About the Game
+## The Premise
 
 Inspired by *Beetle Mania* from *Super Mario RPG*, Asteroid Ambush is a playable arcade-style game built around shooting bouncing asteroids.
 
 The goal was to recreate the original gameplay while introducing a few changes of my own, including a horizontal shockwave for clearing low-bouncing asteroids.
 
 **[Play Asteroid Ambush on Game Jolt](https://gamejolt.com/games/AsteroidAmbush/641229)**
+
+## Core Gameplay
+- Left/Right movement of the Player Spaceship
+- Vertical firing of the primary weapon to destroy falling asteroids
+- Horizontal shockwave to eliminate low-bouncing asteroids (no score added)
+- Score multiplier for chair reactions from destroyed asteroids
+- Extended gameplay by rapidly pressing the fire button after being hit by asteroids or debris
+- Recovery and shockwave +1 pick-up items
 
 ## My Contributions
 
