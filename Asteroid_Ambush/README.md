@@ -20,17 +20,17 @@ The goal was to recreate the original gameplay while introducing a few changes o
 
 ## Development Challenges
 
-The primary challeges involved the scoring system and how to handle the bouncing asteroids that got too low to shoot.
+The primary challenges involved the scoring system and how to handle the bouncing asteroids that got too low to shoot.
 
-I solved the scoring problem by forwarding asteroid instance object IDs to related debris instance objects before destroying that asteroid. This info forwarding include score and score multiplier values that would be passed on if the debris hit another asteroid.
+I solved the scoring problem by passing asteroid instance IDs and related scoring data to the debris objects created when an asteroid was destroyed. This information included score values and multipliers that could then be carried forward if the debris collided with another asteroid.
 
-At the time that I made this game, I was still very much a novice. I didn't fully understand all the nuances of game design or the tool I used. Rather than "fighting" the system, I simply created a new mechanic. This is how the horizontal shock wave came about. I couldn't figure out how to address the asteroids that bounced too low with the way I had programmed it, so, I just added a way to wipe them out altogether!
+At the time that I made this game, I was still very much a novice. I didn't fully understand all the nuances of game design or the tool I used. Rather than "fighting" the system, I simply created a new mechanic. This is how the horizontal shockwave came about. I couldn't figure out how to address the asteroids that bounced too low with the way I had programmed it, so, I just added a way to wipe them out altogether!
 
 ## Lessons Learned
 
 The biggest lesson I learned was the confidence I gained when I simply saw a project through to the end. What this means is that I have always struggled to finish what I start. The reasons why are varied and long. But now that I had a first-hand experience of finishing a project, I had a new foundation to build upon when it came to what I needed to do to make larger, more ambitious projects.
 
-I further learned about the need for promotion, planning, and seeking help from colaborators for art and music. 
+I further learned about the need for promotion, planning, and seeking help from collaborators for art and music. 
 
 ## Screenshots
 
@@ -38,7 +38,7 @@ I further learned about the need for promotion, planning, and seeking help from 
 
 ## Project Background
 
-Asteroid Ambush is a free-to-play game because Nintendo is already picky about people making games based on their IPs. Rather than a commercial project, it was a personal challenge: take an existing gameplay concept, reproduce it as faithfully as possible, and prove to myself that I could finish what I started.
+Asteroid Ambush was developed as a free, noncommercial fan project rather than a commercial release. Its purpose was to challenge myself to recreate an existing gameplay concept as faithfully as possible, while introducing a few original elements and proving to myself that I could finish what I started.
 
 The result is a complete, playable fan-made project.
 
