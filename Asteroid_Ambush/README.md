@@ -34,7 +34,8 @@ I further learned about the need for promotion, planning, and seeking help from 
 
 ## Screenshots
 
-*Add authentic gameplay screenshots.*
+![Asteroid Ambush Title Screen](images/AA-Title_Screen.png)
+![Asteroid Ambush Gameplay](images/AA-Game_Play.png)
 
 ## Project Background
 
