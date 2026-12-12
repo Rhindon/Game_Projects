@@ -1,6 +1,8 @@
 # Asteroid Ambush
-
-**Status:** Completed | **Engine:** Construct 3
+**Genre:** 2D arcade shooter  
+**Status:** Completed / Playable  
+**Engine:** Construct 2 (later revisions in Construct 3)  
+**Project Type:** Free, noncommercial fan project
 
 *A personal challenge to recreate a classic mini-game and see a development project through to completion.*
 
