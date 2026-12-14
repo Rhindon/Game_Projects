@@ -94,6 +94,8 @@ A collection of my original sketches, including items, actions, and more...
 
 **[Browse Mr Spy Concept Art](Mr_Spy_Concept_Art)**
 
+![Things Mr Spy Can Do](2
+
 ## Connection to The Kuur Conspiracy
 
 Mr Spy, F.I.N.N., and Anti_Virus explore connected events from different perspectives. Their key story intersections are predetermined. Optional decisions in one game do not change another game's events, progress, or saved state. Each title is intended to be understandable on its own, with additional context emerging when the stories are considered together.
