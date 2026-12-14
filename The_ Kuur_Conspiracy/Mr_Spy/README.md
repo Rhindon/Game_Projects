@@ -92,7 +92,7 @@ A visual introduction to *Mr Spy*, showcasing the game's premise, inspirations, 
 
 A collection of my original sketches, including items, actions, and more...
 
-**[Browse Mr Spy Concept Art](Mr_Spy/Mr_Spy_Concept_Art)**
+**[Browse Mr Spy Concept Art](Mr_Spy_Concept_Art)**
 
 ## Connection to The Kuur Conspiracy
 
