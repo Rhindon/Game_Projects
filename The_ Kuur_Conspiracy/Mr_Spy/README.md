@@ -94,7 +94,7 @@ A collection of my original sketches, including items, actions, and more...
 
 **[Browse Mr Spy Concept Art](Mr_Spy_Concept_Art)**
 
-![Things Mr Spy Can Do](2
+![In A Juicy Pickle](Mr_Spy_Concept_Art/2017-01-11_01_juicy_pickle.jpg)
 
 ## Connection to The Kuur Conspiracy
 
