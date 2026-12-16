@@ -29,9 +29,9 @@ The central player goals are curiosity, self-reliance, cleverness, and playful s
 
 ### My Contributions
 
-_(Aside from the fact that currently I'm the **sole** developer on the entire project.)_
+_(Aside from the fact that currently I'm the **sole** developer on the entire project.)_  
 - Developed the original game concept, protagonist, setting, and overall creative direction.
-- Developed the game features based on the following inspiractions
+- Developed the game features based on the following inspirations:
   - Gameplay: "Elevator Action" (1983) arcade game
     - Stealth and exploration
   - Mechanics: "MacGyver" TV show (1985-1992)
@@ -94,6 +94,10 @@ A collection of my original sketches, including items, actions, and more...
 
 **[Browse Mr Spy Concept Art](Mr_Spy_Concept_Art)**
 
-## Connection to The Kuur Conspiracy
+![In A Juicy Pickle](Mr_Spy_Concept_Art/2017-01-11_01_juicy_pickle.jpg)
+
+## Additional Context
+
+### Connection to The Kuur Conspiracy
 
 Mr Spy, F.I.N.N., and Anti_Virus explore connected events from different perspectives. Their key story intersections are predetermined. Optional decisions in one game do not change another game's events, progress, or saved state. Each title is intended to be understandable on its own, with additional context emerging when the stories are considered together.
