@@ -16,7 +16,7 @@ The game combines frantic combat with the freedom to explore a sprawling compute
 - **Balance urgency against discovery.** Clearing enemy concentrations creates opportunities to investigate, but spending too long exploring can leave other areas vulnerable. Periods of relative calm are intended to give way to renewed threats.
 - **Upgrade the Hunter File.** Collect binary-inspired bits and assemble bytes to improve abilities and combat stats. Suggested starting configurations offer different emphases on offensive, defensive, and balanced capabilities, with options for greater player customization.
 - **Adapt to changing conditions.** A proposed *computer cycle system* introduces timed changes to enemy behavior and region-specific environmental hazards, encouraging players to reassess their approach.
-- **Challenge the final boss immediately — or prepare first.** **Challenge the final boss immediately — or prepare first.** The Hunter File begins in a massive central HUB, home to the final boss. Players can challenge it immediately, but at a severe disadvantage. As the boss grows stronger over time, exploring other regions provides recovery opportunities and upgrades to help close the power gap. Routes to these regions are relatively safe, allowing players to explore without confronting the boss first.
+- **Challenge the final boss immediately — or prepare first.** The Hunter File begins in a massive central HUB, home to the final boss. Players can challenge it immediately, but at a severe disadvantage. As the boss grows stronger over time, exploring other regions provides recovery opportunities and upgrades to help close the power gap. Routes to these regions are relatively safe, allowing players to explore without confronting the boss first.
 
 Limited stealth and environmental puzzles support the exploration: some encounters are better avoided, while secrets, shortcuts, and system access may depend on observation and navigation rather than combat alone.
 
@@ -36,9 +36,9 @@ For the game feel, I want to give the player the sense that the conditions of th
 _(All proposed features are in conceptual stages presently.)_
 
 - Developed the original game concept, including the Hunter File protagonist, central infection threat, and computer-inspired setting.
-- Designed proposed gameplay system involving virus replication, regional threat management, exploration, combat, and upgrades.
+- Designed proposed gameplay systems involving virus replication, regional threat management, exploration, combat, and upgrades.
 - Developed the concept of an interconnected computer world where the player's decisions influence conditions across multiple regions.
-- Planned nonlinear progression, including opportunities to challenge the final boss early or explore other regions to improve the player's chances. Players can explore virtually any area of the computer from the start and in any order. (This further takes minor influence from the Mega Man franchise, where defeating one boss (and acquiring their power) will affect other levels and/or will grant an advantage over other bosses.
+- Planned nonlinear progression, including opportunities to challenge the final boss early or explore other regions to improve the player's chances. Players can explore virtually any area of the computer from the start and in any order. (This takes minor influence from the Mega Man franchise, where defeating one boss (and acquiring their power) will affect other levels and/or will grant an advantage over other bosses.)
 - Created design documentation exploring enemy behaviors, weapons, system maps, interface concepts, and progression mechanics.
 - Experimented with early technical implementations, although no representative playable prototype has been completed.
 - Personally created the original design sketches, system maps, interface mockups, and other visual documentation using pencil and paper or MS Paint.
@@ -83,9 +83,9 @@ My next priorities include:
 
 Ultimately, I want *Anti_Virus* to be more than a fast-paced shooter with a computer-themed setting. I want to create an interconnected world that responds meaningfully to the player's decisions, where every victory, setback, and discovery contributes to the condition of the system as a whole.
 
-## Screenshots and Media
+## Screenshots & Media
 
-![Anti_Virus Game Pilars](images/2021-12-27_01_Anti_Virus_Game_Pillars.jpg)
+![Anti_Virus Game Pillars](images/2021-12-27_01_Anti_Virus_Game_Pillars.jpg)
 ![Anti_Virus Enemy Population](images/2022-02-25_01_Anti_Virus_Virus_Pop_By_Area.jpg)
 
 ## Additional Context
