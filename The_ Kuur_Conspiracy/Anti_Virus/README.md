@@ -85,6 +85,9 @@ Ultimately, I want *Anti_Virus* to be more than a fast-paced shooter with a comp
 
 ## Screenshots and Media
 
+![Anti_Virus Game Pilars](images/2021-12-27_01_Anti_Virus_Game_Pillars.jpg)
+![Anti_Virus Enemy Population](images/2022-02-25_01_Anti_Virus_Virus_Pop_By_Area.jpg)
+
 ## Additional Context
 
 ### Connection to The Kuur Conspiracy
