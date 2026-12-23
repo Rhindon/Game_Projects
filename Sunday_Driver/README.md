@@ -1,7 +1,7 @@
 # Sunday Driver (Working Title)
 
 **Genre:** Open-world driving / exploration  
-**Status:** Development is on hold; limited technical experimentation ongoing 
+**Status:** Development is on hold; limited technical experimentation ongoing  
 **Engine:** Construct 3  
 **Project Type:** Independent game project  
 
@@ -28,14 +28,23 @@ My goal is to make driving feel exhilarating without being exhausting. With rela
   - **Survival:** Reach a series of waypoints while managing a limited fuel supply.
   - **Escape:** Outmaneuver pursuing vehicles before running out of fuel.
 
-- **Manage fuel and vehicle performance.** Fuel is continuously consumed, even while idling, though at a slower rate during free roaming than during active challenges. Players must plan their routes and refueling stops while balancing acceleration, steering, drifting, and braking. Discoverable fuel tanks would allow players to permanently increase fuel capacity and drive longer between gas stations. Certain missions may also introduce payloads that affect vehicle handling. Fuel management is always a factor. However, different game modes may force the player to follow defined routes with limited fueling station locations.
+- **Manage fuel and vehicle performance.** Fuel is continuously consumed, even while idling, though at a slower rate during free roaming than during active challenges. Players must plan their routes and refueling stops while balancing acceleration, steering, drifting, and braking. Discoverable fuel tanks would allow players to permanently increase fuel capacity and drive longer between gas stations. Certain missions may also introduce payloads that affect vehicle handling. Different game modes may force the player to follow defined routes with limited fueling station locations.
 
 - **Enjoy the freedom of free roaming.** Outside active challenges, players can explore the city at their own pace, discover new routes, collect items, and become familiar with its districts.
 
 - **Find your own driving rhythm.** The intended controls emphasize accessibility and responsiveness, allowing players to develop the skill needed to maintain a smooth, satisfying flow through increasingly demanding roads.
 
-## Presentation and Player Experience
+## Presentation & Player Experience
 
+### Presentation  
+
+_Sunday Driver_ is a game that I want to feel visually unique, easy to read, and vibrant. Rather than relying upon the most detailed graphics, the game will use a simplified mashup of cell-shaded graphics and pixel art. Each district of the city will have its own color palette, building design, and unique landmark(s). Instead of having a huge list of various details as many realistic driving/racing games have, the setting will use the overall vibe to set the tone.
+
+The music will also act as a character trait for the game, with each district having at least two tracks unique to that location (one for day, one of the night...and with a seamless transition between the two)...with many more tracks that are discoverable through exploration. Each district type will have a specific genre (eg: the industrial district will be more grunge rock, and the park district will be more orchestral), making districts familiar but won't lose their identity to that same familiarity. The sound effects have not been considered much (yet), but I am considering somewhere between 16-bit and 64-bit quality to keep with the colorful arcade feel.
+
+### Player Experience  
+
+The experience I deeply hope to deliver is the pure thrill of driving fast through a large, varied cityscape. While it will not be nearly as large as any of the games that have inspired this project (eg: _Burnout Paradise Remastered_ and _Need For Speed: Most Wanted U_), my hope is that the player will feel as if they're on an endless drive of pure speed. Whether taking the long, flowing roads outside the main city districts, or weaving through the twists and turns therein, I want the player to feel a sense of joy and abandon of driving even before they attempt any of the game's driving missions. With exploration being a complimentary but vital part of the game's features, I hope to make the player feel rewarded for the time spent simply enjoying the experience at its most basic element: driving fast.
 
 ## Design & Development
 
@@ -47,8 +56,6 @@ My goal is to make driving feel exhilarating without being exhausting. With rela
 - Planned distinctive city districts, environmental obstacles, landmarks, and opportunities for exploration.
 - Developed proposed challenge modes, fuel-management mechanics, and vehicle upgrades.
 - Created and organized game-design documentation using Milanote, including gameplay concepts, progression ideas, and visual references.
-
-### Development Challenges
 
 ### Development Challenges
 
@@ -66,7 +73,33 @@ My Milanote boards document the game's proposed mechanics, challenge modes, driv
 
 **Development note:** Some driving mechanics have undergone early implementation and experimentation, while other features remain conceptual or subject to revision. The documentation reflects the game's intended direction rather than a complete set of implemented systems.
 
-## Project Status & Future Plans
+## Lessons Learned
 
-## Slated Plans and Ideas
- - **Delivery Dash:** Collect and transport payloads to designated destinations while dealing with traffic, obstacles, and potential interference. (Note: this may become the more prominent gameplay mode with variation.)
+[pending...]
+
+## Project Status & Future Plans  
+
+### Project Status  
+
+The game is still very much in its early stages. I've been stuck in trying to find the balance between "driving feel" and implementing a viable road design system. Both will have to go hand-in-hand, for how the car drives will affect _and_ depend upon the road design, and vice versa. Once I have those two features locked in, I estimate that the rest of the project will be "easier" to implement. The game modes, adding hidden paths, testing additional mechanics will be among some of the allegedly simpler components. (But that might just be my naïveté speaking.) In addition to the game's status, I have friends on "standby" willing to contribute. The holdup rests in the necessity of available funds and planning so they know what it is, exactly, that they'll be doing.
+
+### Future Plans  
+
+In a nutshell:
+- Implement the road design system
+- Refine and finalize the car driving mechanics
+- Add a simple "point A to point B" gameplay feature
+- Finalize a single district layout
+  - Work on adding a second layout to test the tunnel that hides the transition between layouts and maintain the semblance of a larger, connected city
+- Add basic scenery and landmarks
+- Refine the gas system
+  - Add gas stations
+- Prepare scripts for voice actors, including an in-world "radio DJ"
+- **Delivery Dash:** Collect and transport payloads to designated destinations while dealing with traffic, obstacles, and potential interference. (Note: this may become the more prominent gameplay mode with variation.)
+  - This is a specific game mode that I am considering to add greater variety and interest to the games driving missions.
+
+This is definitely not a complete list, but it summarizes much of my more immediate plans.
+
+## Screenshots & Media  
+
+[pending uploads...]
