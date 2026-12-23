@@ -44,7 +44,7 @@ The music will also act as a character trait for the game, with each district ha
 
 ### Player Experience  
 
-The experience I deeply hope to deliver is the pure thrill of driving fast through a large, varied cityscape. While it will not be nearly as large as any of the games that have inspired this project (eg: _Burnout Paradise Remastered_ and _Need For Speed: Most Wanted U_), my hope is that the player will feel as if they're on an endless drive of pure speed. Whether taking the long, flowing roads outside the main city districts, or weaving through the twists and turns therein, I want the player to feel a sense of joy and abandon of driving even before they attempt any of the game's driving missions. With exploration being a complimentary but vital part of the game's features, I hope to make the player feel rewarded for the time spent simply enjoying the experience at its most basic element: driving fast.
+The experience I deeply hope to deliver is the pure thrill of driving fast through a large, varied cityscape. While it will not be nearly as large as any of the games that have inspired this project (eg: _Burnout Paradise Remastered_ and _Need For Speed: Most Wanted U_), my hope is that the player will feel as if they're on an endless drive of pure speed. Whether taking the long, flowing roads outside the main city districts, or weaving through the twists and turns therein, I want the player to feel a sense of joy and abandon of driving even before they attempt any of the game's driving missions. With exploration being a complementary but vital part of the game's features, I hope to make the player feel rewarded for the time spent simply enjoying the experience at its most basic element: driving fast.
 
 ## Design & Development
 
@@ -75,13 +75,19 @@ My Milanote boards document the game's proposed mechanics, challenge modes, driv
 
 ## Lessons Learned
 
-[pending...]
+The art of simplicity is a deceptively complex thing. Even though I am not seeking to make a hyper-realistic driving game, I still have to make sure the features work well together and allow the game to speak for itself and to do so clearly without the player having to think about it.
+
+I have struggled to find creative solutions to the limitations within Construct 3. The road system is a worth example: If I go with pre-set road tiles, I have easy-to-place tiles, but I am also extremely limited to just those tiles. It would take (and has taken) an extremely long time to design all the road pieces and ensure their seamlessness. I get the level of artistic detail I want, but adding more pieces would be a more painstaking task. Sacrificing the pre-set tile system would give me more flexibility of road types, but I have struggled with making the roads connect seamlessly.
+
+And through it all, both approaches would be tedious for even one district of the planned city.
+
+Although I believe I am keeping everything within a reasonable scope, I have also struggled to devise a non-racing series of game modes that would be exciting, varied, and have a semblance of answering the question: "Why am I even doing this?"
 
 ## Project Status & Future Plans  
 
 ### Project Status  
 
-The game is still very much in its early stages. I've been stuck in trying to find the balance between "driving feel" and implementing a viable road design system. Both will have to go hand-in-hand, for how the car drives will affect _and_ depend upon the road design, and vice versa. Once I have those two features locked in, I estimate that the rest of the project will be "easier" to implement. The game modes, adding hidden paths, testing additional mechanics will be among some of the allegedly simpler components. (But that might just be my naïveté speaking.) In addition to the game's status, I have friends on "standby" willing to contribute. The holdup rests in the necessity of available funds and planning so they know what it is, exactly, that they'll be doing.
+The game is still very much in its early stages. I've been stuck in trying to find the balance between "driving feel" and implementing a viable road design system. Both will have to go hand in hand, for how the car drives will affect _and_ depend upon the road design, and vice versa. Once I have those two features locked in, I estimate that the rest of the project will be "easier" to implement. The game modes, adding hidden paths, and testing additional mechanics will be among some of the allegedly simpler components. (But that might just be my naïveté speaking.) In addition to the game's status, I have friends on "standby" willing to contribute. The holdup rests in the necessity of available funds and planning so they know what it is, exactly, that they'll be doing.
 
 ### Future Plans  
 
