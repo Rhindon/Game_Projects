@@ -5,6 +5,8 @@
 **Engine:** Construct 3  
 **Project Type:** Independent game project  
 
+![Sunday Driver temp logo](images/2026-05-04_Sunday_Driver_Logo_temp.png)
+
 ## The Premise
 
 *Sunday Driver* is an open-world driving game built around speed, exploration, and the satisfying flow of navigating a colorful, interconnected city.
