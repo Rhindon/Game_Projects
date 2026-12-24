@@ -1,9 +1,9 @@
 # F.I.N.N.: A.I. on the Run
 
-**Genre:** Stealth / Exploration / Puzzle Adventure
-**Status:** Early prototype / Conceptual development
-**Engine:** Construct 3
-**Part of:** The Kuur Conspiracy
+**Genre:** Stealth / Exploration / Puzzle Adventure  
+**Status:** Early prototype / Conceptual development  
+**Engine:** Construct 3  
+**Part of:** The Kuur Conspiracy  
 
 ## The Premise
 
