@@ -6,7 +6,8 @@
 **Project Type:** Independent game project  
 
 ![Sunday Driver temp logo](images/2026-05-04_Sunday_Driver_Logo_temp.png)
-
+This is an AI-generated placeholder image. It is not the final art style but represents what the game could look like. All final art will be human-designed
+.
 ## The Premise
 
 *Sunday Driver* is an open-world driving game built around speed, exploration, and the satisfying flow of navigating a colorful, interconnected city.
@@ -42,11 +43,11 @@ My goal is to make driving feel exhilarating without being exhausting. With rela
 
 _Sunday Driver_ is a game that I want to feel visually unique, easy to read, and vibrant. Rather than relying upon the most detailed graphics, the game will use a simplified mashup of cell-shaded graphics and pixel art. Each district of the city will have its own color palette, building design, and unique landmark(s). Instead of having a huge list of various details as many realistic driving/racing games have, the setting will use the overall vibe to set the tone.
 
-The music will also act as a character trait for the game, with each district having at least two tracks unique to that location (one for day, one of the night...and with a seamless transition between the two)...with many more tracks that are discoverable through exploration. Each district type will have a specific genre (eg: the industrial district will be more grunge rock, and the park district will be more orchestral), making districts familiar but not losing their identity to that same familiarity. The sound effects have not been considered much (yet), but I am considering somewhere between 16-bit and 64-bit quality to keep with the colorful arcade feel.
+The music will also act as a character trait for the game, with each district having at least two tracks unique to that location (one for day, one for nighttime...and with a seamless transition between the two)...with many more tracks that are discoverable through exploration. Each district type will have a specific genre (eg: the industrial district will be more grunge rock, and the park district will be more orchestral), making districts familiar but not losing their identity to that same familiarity. The sound effects have not been considered much (yet), but I am considering somewhere between 16-bit and 64-bit quality to keep with the colorful arcade feel.
 
 ### Player Experience  
 
-The experience I deeply hope to deliver is the pure thrill of driving fast through a large, varied cityscape. While it will not be nearly as large as any of the games that have inspired this project (eg: _Burnout Paradise Remastered_ and _Need For Speed: Most Wanted U_), my hope is that the player will feel as if they're on an endless drive of pure speed. Whether taking the long, flowing roads outside the main city districts or weaving through the twists and turns therein, I want the player to feel a sense of joy and abandon of driving even before they attempt any of the game's driving missions. With exploration being a complementary but vital part of the game's features, I hope to make the player feel rewarded for the time spent simply enjoying the experience at its most basic element: driving fast.
+The experience I deeply hope to deliver is the pure thrill of driving fast through a large, varied cityscape. While it will not be nearly as large as any of the games that have inspired this project (eg: _Burnout Paradise Remastered_ and _Need For Speed: Most Wanted U_), my hope is that the player will feel as if they're on an endless drive of pure speed. Whether taking the long, flowing roads outside the main city districts or weaving through the twists and turns therein, I want the player to feel a sense of joy and abandon in driving even before they attempt any of the game's driving missions. With exploration being a complementary but vital part of the game's features, I hope to make the player feel rewarded for the time spent simply enjoying the experience at its most basic element: driving fast.
 
 ## Design & Development
 
@@ -91,7 +92,7 @@ Experimenting with different missions, including a possible delivery-based mode,
 
 ### Project Status  
 
-The game is still very much in its early stages. I've been stuck in trying to find the balance between "driving feel" and implementing a viable road design system. Both will have to go hand in hand, for how the car drives will affect _and_ depend upon the road design, and vice versa. Once I have those two features locked in, I estimate that the rest of the project will be "easier" to implement. The game modes, adding hidden paths, and testing additional mechanics will be among some of the allegedly simpler components. (But that might just be my naïveté speaking.) In addition to the game's status, I have friends on "standby" willing to contribute. The holdup rests in the necessity of available funds and planning so they know what it is, exactly, that they'll be doing.
+The game is still very much in its early stages. I've been stuck trying to find the balance between "driving feel" and implementing a viable road design system. Both will have to go hand in hand, for how the car drives will affect _and_ depend upon the road design, and vice versa. Once I have those two features locked in, I estimate that the rest of the project will be "easier" to implement. The game modes, adding hidden paths, and testing additional mechanics will be among some of the allegedly simpler components. (But that might just be my naïveté speaking.) In addition to the game's status, I have friends on "standby" willing to contribute. The holdup rests in the necessity of available funds and planning so they know what it is, exactly, that they'll be doing.
 
 ### Future Plans  
 
@@ -112,11 +113,15 @@ This is definitely not a complete list, but it summarizes much of my more immedi
 
 ## Screenshots & Media  
 
+### The Game In Action
 ![SD Screenshot](images/2025-01-14_SD_Video_Screenshot.png)  
 [YouTube Video from my channel for early Sunday Driver footage](https://www.youtube.com/watch?v=ztHmRlGLqKo)
 
-Sample layout of the city districts, each one representing the original maps drawn by the kids.  
-![Sample city layout](images/SD_All_Districts.jpg)
+### AI Sample of City District Layout
+![Sample city layout](images/2026-12-24_Sunday_Driver_Districts_AI_sample.png)
 
-The Game Pillars  
-![Game Pillars](image/2025-01-18_01_Game_Pillars.png)
+### The Game Pillars  
+![Game Pillars](images/2025-01-18_01_Game_Pillars.png)
+
+### Samples of the Kids' Original Drawings
+<img src="images/MAPS_2024-10-29_SD_Map_Montrell.jpg" width="25%" alt="Montrell's map"><img src="images/MAPS_2024-10-29_SD_Map_Anna.jpg" width="25%" alt="Anna's map"><img src="images/MAPS_2024-10-29_SD_Map_Ava.jpg" width="25%" alt="Ava's map"><img src="images/MAPS_2024-10-29_SD_Map_Edward.jpg" width="25%" alt="Edward's map">
