@@ -112,4 +112,11 @@ This is definitely not a complete list, but it summarizes much of my more immedi
 
 ## Screenshots & Media  
 
+![SD Screenshot](images/2025-01-14_SD_Video_Screenshot.png)  
 [YouTube Video from my channel for early Sunday Driver footage](https://www.youtube.com/watch?v=ztHmRlGLqKo)
+
+Sample layout of the city districts, each one representing the original maps drawn by the kids.  
+![Sample city layout](images/SD_All_Districts.jpg)
+
+The Game Pillars  
+![Game Pillars](image/2025-01-18_01_Game_Pillars.png)
