@@ -6,7 +6,8 @@
 **Project Type:** Independent game project  
 
 ![Sunday Driver temp logo](images/2026-05-04_Sunday_Driver_Logo_temp.png)
-
+This is an AI-generated placeholder image. It is not the final art style but represents what the game could look like. All final art will be human-designed
+.
 ## The Premise
 
 *Sunday Driver* is an open-world driving game built around speed, exploration, and the satisfying flow of navigating a colorful, interconnected city.
