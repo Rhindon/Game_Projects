@@ -98,3 +98,78 @@ These materials explore subjects such as:
 - How F.I.N.N.'s developing understanding of the world could influence both gameplay and storytelling.
 
 **Development note:** The original documentation contains many proposed features that have not been implemented or tested together. The early prototypes demonstrate isolated technical experiments rather than a complete or representative version of the intended game.
+
+## Lessons Learned
+
+**Game Design:** One of the biggest challenges I've encountered with *F.I.N.N.* is recognizing the difference between having an exciting idea and knowing how to turn it into engaging gameplay. A stealth game built around a curious, technologically advanced robot sounds straightforward enough, but the more I explore the concept, the more questions arise about how its mechanics should complement one another.
+
+My earliest prototypes focused primarily on individual ideas and figuring out how to make them work. But I was still very naive about the art of game design. Being aware of how those mechanics should complement the game's story and themes was not something I was prepared for. Even now, with a bit more wisdom, I find this challenge to be daunting.
+
+F.I.N.N.'s inability to fight directly presents an interesting design challenge. If players must rely primarily on stealth, observation, and environmental manipulation, those systems need to provide enough variety and flexibility to keep the experience entertaining rather than frustrating. Simply making enemies difficult to avoid isn't necessarily the same thing as creating enjoyable stealth gameplay.
+
+I hope to solve this problem with creative interactivity with the environment. The more F.I.N.N. learns about the world around him, the more the player has at his disposal to devise creative solutions. A series of security doors, pressure plates in floors, movement sensors, broken electrical panels... All things to examine, manipulate, and utilize to assist F.I.N.N. and ensure his survival and growth.
+
+**Technical Development:** My early Construct experiments gave me opportunities to explore individual mechanics such as robotic sentries, radar detection, hidden passages, and environmental interactions. However, getting a feature to function independently is only part of the challenge. Determining how those systems should coexist — and whether the resulting gameplay is actually enjoyable — requires considerably more experimentation.
+
+**Creative Development:** Perhaps the most interesting challenge is learning how to see the world through F.I.N.N.'s eyes. I'm so accustomed to understanding everyday objects and situations that imagining how someone might interpret them without any prior experience requires a conscious effort. And this is coming from a man who delights in nuances of children's often comical commentary.
+
+I want F.I.N.N.'s discoveries and misunderstandings to feel sincere rather than becoming a continuous stream of jokes. The goal isn't simply to make players laugh at F.I.N.N.'s innocence, but to encourage them to appreciate the curiosity and wonder behind it. This isn't a comedy built around scripted one-liners, but around the innocent observations and discoveries we all experienced as children, before the extraordinary became ordinary.
+
+**Project Scope:** If there's one thing this project has demonstrated, it's how quickly a seemingly simple premise can grow into an enormous collection of proposed mechanics, story ideas, environmental interactions, and technical challenges. (The script for F.I.N.N.'s internal and external thoughts will be delightfully insane and long. Oh, and it has to sound like it's coming from a robot, not a child.)
+
+Although I've accumulated plenty of design documentation, I recognize that a large collection of ideas doesn't automatically make a cohesive game. Eventually, I'll need to determine which features are essential to the experience, which can be simplified, and which may need to remain on the drawing board.
+
+For now, *F.I.N.N.* has taught me that sometimes the greatest challenge isn't coming up with another idea — it's deciding what to do with all the ones I've already got.
+
+## Project Status & Future Plans
+
+### Project Status
+
+*F.I.N.N.* will probably be the last game developed in *The Kuur Conspiracy* trilogy. Ironically, it might actually serve the overarching story better to be released first.
+
+Because F.I.N.N.'s adventure focuses heavily on his personal experiences rather than the larger conspiracy, he remains somewhat blissfully unaware (as much as an artificial intelligence can be blissful) of the significance of events unfolding around him. Imagine a butterfly fluttering through a warzone, landing peacefully on a flower while the ground explodes around it, completely unfazed.
+
+This approach would keep much of the larger conspiracy veiled, allowing *Mr Spy* and *Anti_Virus* to unpack its deeper implications with greater focus.
+
+However, the sheer scope of F.I.N.N.'s interactions with the environment will likely be the project's greatest development challenge, followed closely by its puzzles and worldbuilding.
+
+That leaves the project's realistic development status in limbo. Working alone, I anticipate that bringing this vision to life could take years. A development team would make the undertaking more manageable, but it would remain challenging. And prioritizing *F.I.N.N.* would mean postponing the other two games, both of which already have considerably more extensive development plans.
+
+For now, the project's place in the trilogy's development and release schedule remains undecided.
+
+### Future Plans
+
+Before beginning any substantial prototyping, I want to establish the heart of the game.
+
+*F.I.N.N.* is intended to be more than a stealth and exploration adventure. I want it to reconnect players with the awe, wonder, and curiosity of experiencing the world as though everything were new.
+
+Although I don't intend to include explicit Biblical references, this creative direction is inspired by my belief that God created us with the capacity to delight in discovery and experience wonder at the world around us, with the same kind of awe that a child might have.
+
+From there, my priorities will be to establish F.I.N.N.'s core abilities and design environmental features that complement those capabilities. I'll also need to develop a collection of environments with enough subtle variation to keep exploration feeling fresh without confusing players or undermining their growing familiarity with the world.
+
+Above all, I want even the simplest interactions to carry the possibility of discovery — making familiar objects and ordinary actions feel special again.
+
+## Screenshots & Media
+
+The following images and recordings document early technical experiments conducted during December 2015 and January 2016. These prototypes were created to test individual gameplay mechanics rather than demonstrate a complete or representative version of the intended game.
+
+### Early Prototype Screenshots
+
+**Radar System**
+
+Early experiments with F.I.N.N.'s radar functionality and environmental detection.
+
+![Radar Experiment 1](images/2015-12-21_01_Radar.png)
+![Radar Experiment 2](images/2015-12-21_02_Radar.png)
+
+### Technical Demonstrations
+
+Additional prototype recordings document experiments involving:
+
+- Robotic sentry movement and detection
+- Radar scanning and environmental interactions
+- Hidden passages and switch-operated doors
+- Collectible items and object interaction
+- Environmental lighting
+
+These recordings illustrate early development work and are not representative of finalized gameplay.
