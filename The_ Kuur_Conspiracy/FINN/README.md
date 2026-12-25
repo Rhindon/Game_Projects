@@ -7,6 +7,8 @@
 
 ## The Premise
 
+_Temporary AI-generated Logo_
+
 F.I.N.N. was created to be an advanced artificial intelligence system capable of infiltration, espionage, and reconnaissance. But when a compassionate scientist discovers the sinister intentions behind his creation, she secretly gives him something his creators never intended: the freedom to make his own choices.
 
 However, that newfound freedom comes with a rather unexpected side effect. Despite his advanced capabilities and enormous capacity for information, F.I.N.N. lacks the raw data for understanding the strange world around him, and now experiences the world with the curiosity, innocence, and limited understanding of a child.
