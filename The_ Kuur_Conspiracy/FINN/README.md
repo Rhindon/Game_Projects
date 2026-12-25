@@ -7,6 +7,7 @@
 
 ## The Premise
 
+![FINN Logo](images/FINN_AI-gen_Conceptual_Logo.png)  
 _Temporary AI-generated Logo_
 
 F.I.N.N. was created to be an advanced artificial intelligence system capable of infiltration, espionage, and reconnaissance. But when a compassionate scientist discovers the sinister intentions behind his creation, she secretly gives him something his creators never intended: the freedom to make his own choices.
