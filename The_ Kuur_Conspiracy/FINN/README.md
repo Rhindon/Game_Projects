@@ -180,13 +180,13 @@ Early experiments with F.I.N.N.'s radar functionality and environmental detectio
 
 Additional prototype recordings document experiments involving:
 
-- Robotic sentry movement and detection
-- Radar scanning and environmental interactions
-- Hidden passages and switch-operated doors
-- Collectible items and object interaction
-- Environmental lighting
+#### Speed-Sensitive Sentry Scanners (Video)
+[Early video recording of speed-sensitive sentry scanners](images/12-13-15_01_Enemy_Sentry_Speed_Sense_Test.mp4)
 
-These recordings illustrate early development work and are not representative of finalized gameplay.
+#### Radar Application, Environment Interaction, & Finding Hidden Passages
+[Early video recording of environment interaction](images/12-24-2015_01_Radar_and_Switches.mp4)
+
+_These recordings illustrate early development work and are not representative of finalized gameplay._
 
 ## Additional Context
 
