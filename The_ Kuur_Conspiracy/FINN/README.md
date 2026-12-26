@@ -20,6 +20,9 @@ Determined to find and rescue Dr. Rickards, he'll uncover clues about his creato
 
 But beneath the espionage and environmental puzzles lies a more personal adventure: **What happens when a machine designed to obey discovers that it can choose?** And what better way to discover the world than through the eyes of someone seeing it for the very first time?
 
+![AI-generated concept sketch of FINN](images/FINN_AI_Conceptual.png)
+_Temporary AI-generated "sketch" of F.I.N.N._
+
 ## Core Gameplay
 
 - **Explore a world of unfamiliar wonders.** Navigate interconnected laboratories, security areas, hidden passages, and environments beyond the facility. F.I.N.N.'s curiosity encourages players to investigate their surroundings, discover useful information, and occasionally find humor in everyday objects that he doesn't quite understand.
