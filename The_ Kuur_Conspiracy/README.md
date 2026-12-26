@@ -141,3 +141,46 @@ I want each game to reward curiosity, encourage creative thinking, and provide p
 And if players finish one adventure, experience another, and suddenly realize that something they previously overlooked had a much greater significance?
 
 That's exactly the kind of discovery I'm hoping to create.
+
+## Project Status & Future Plans
+
+### Current Development Status
+
+*The Kuur Conspiracy* remains in conceptual development, supported by extensive game design documentation, original artwork, story outlines, and early technical experiments conducted across its three individual projects.
+
+Although I've established the central premises, gameplay philosophies, and many of the proposed mechanics for each adventure, none of the three games currently has a representative playable prototype demonstrating its intended gameplay experience.
+
+Each project has progressed differently, with its own collection of design documents, experiments, and outstanding development challenges. Much of my work thus far has involved exploring ideas, identifying technical possibilities, and determining how the individual stories and gameplay systems might complement one another.
+
+### Development & Release Order
+
+The chronological order of the overarching narrative does not necessarily determine the order in which the games will be developed or released.
+
+*Anti_Virus* serves as a precursor to the events of the other two adventures, while *Mr Spy* and *F.I.N.N.* take place during approximately the same period.
+
+However, *F.I.N.N.* may be the most technically demanding of the three, particularly because of the enormous scope of its proposed environmental interactions, character observations, and puzzles. Although its relatively innocent perspective might make it an interesting introduction to the larger mystery, prioritizing its development could significantly delay the other projects.
+
+Consequently, the development and release order remains undecided. My intention is to prioritize practical considerations, including project scope, technical feasibility, and available resources, rather than commit prematurely to a particular sequence.
+
+### Future Plans
+
+My next priorities for *The Kuur Conspiracy* include:
+
+- **Refining the overarching narrative:** Continuing to develop the shared timeline, significant events, character relationships, and story connections while preserving the individual identity of each game.
+- **Establishing manageable project scopes:** Identifying the core gameplay mechanics and essential features needed to create representative prototypes without attempting to implement every proposed idea at once.
+- **Developing and testing prototypes:** Building functional demonstrations of each game's foundational mechanics and evaluating whether the intended gameplay experiences are enjoyable in practice.
+- **Maintaining consistent documentation:** Organizing story references, gameplay specifications, visual concepts, and technical experiments to support future development and potential collaboration.
+- **Exploring development resources:** Evaluating appropriate engines, tools, workflows, and opportunities to collaborate with artists, programmers, musicians, and other contributors.
+- **Planning long-term production:** Determining which project is most practical to develop first and what additional resources would be necessary to bring the larger vision to life.
+
+### Long-Term Vision
+
+Ultimately, I want *The Kuur Conspiracy* to become more than three games connected by a shared fictional universe.
+
+I want each adventure to provide its own memorable experience while contributing to a larger story that rewards observation, exploration, and curiosity.
+
+It's an ambitious undertaking, especially for an independent developer, and I recognize that bringing the complete vision to life could require years of work and collaboration.
+
+For now, I'm focused on developing the ideas, improving my skills, and establishing the foundations needed to turn these concepts into actual games.
+
+The conspiracy may already be written into the world I've imagined, but there's still quite a bit of work ahead before players can begin uncovering it.
