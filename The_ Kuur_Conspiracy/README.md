@@ -184,3 +184,43 @@ It's an ambitious undertaking, especially for an independent developer, and I re
 For now, I'm focused on developing the ideas, improving my skills, and establishing the foundations needed to turn these concepts into actual games.
 
 The conspiracy may already be written into the world I've imagined, but there's still quite a bit of work ahead before players can begin uncovering it.
+
+## My Contributions & Lessons Learned
+
+### My Contributions
+
+As the original creator and currently the sole developer of *The Kuur Conspiracy*, I've been responsible for establishing the overarching vision and developing the three interconnected game concepts.
+
+My contributions include:
+
+- **Original Concept & Worldbuilding:** Conceived *The Kuur Conspiracy* as an interconnected science-fiction narrative spanning three distinct games. Developed the central mystery, fictional setting, underlying events, and broader story framework connecting the individual adventures.
+
+- **Narrative Design & Continuity:** Planned the overarching storyline, character relationships, shared timeline, and predetermined story intersections. Developed a narrative structure that allows each game to function independently while contributing additional context to the larger mystery.
+
+- **Game Concepts & Creative Direction:** Created the original concepts for *Mr Spy*, *Anti_Virus*, and *F.I.N.N.: A.I. on the Run*, including their protagonists, individual premises, gameplay philosophies, narrative themes, and intended player experiences.
+
+- **Gameplay & Systems Design:** Designed proposed gameplay mechanics across three different genres, including stealth and detection systems, environmental manipulation, contextual puzzles, nonlinear exploration, combat, resource management, and interconnected systems that respond to player actions.
+
+- **Character Development:** Developed the personalities, motivations, abilities, and individual circumstances of the primary characters, with particular attention to how their perspectives influence gameplay, dialogue, humor, and storytelling.
+
+- **Environmental & Level Design:** Planned interconnected environments, progression systems, optional discoveries, alternative routes, and opportunities for environmental storytelling. Explored how locations and objects can support both gameplay and narrative development.
+
+- **Concept Art & Visual Documentation:** Created original sketches, maps, diagrams, interface concepts, and other visual references to communicate gameplay ideas, character concepts, environmental layouts, and technical systems.
+
+- **Technical Experimentation:** Conducted early experiments with selected gameplay mechanics using Construct, including enemy detection, robotic sentries, radar systems, environmental interactions, and other foundational systems. These experiments helped investigate technical possibilities but do not yet constitute representative playable prototypes.
+
+- **Game Design Documentation:** Developed and maintained extensive design materials covering individual game concepts, proposed mechanics, narrative connections, character abilities, worldbuilding, progression, and development considerations.
+
+- **Project Planning & Scope Evaluation:** Explored development priorities, technical requirements, potential engine choices, and the feasibility of implementing ambitious gameplay systems as an independent developer. Began identifying where simplification, further experimentation, or future collaboration may be necessary.
+
+Although the majority of *The Kuur Conspiracy* remains conceptual, this work represents years of creative exploration, game design, documentation, and preliminary technical development across three interconnected projects.
+
+### Lessons Learned
+
+The biggest takeaway from this endeavor is managing the scope and watching as one singular idea can exponentially increase all the other considerations for not just _that_ game, but the other two, as well (namely in terms of story development).
+
+Even as the games all remain extensively in conceptual stages, I have had to learn how to take an idea and run it through each game's design pillars and consider how potential gameplay would be affected. It came down to a mental challenge of balancing new ideas with existing concepts that were locked in so far.
+
+I'm also learning not to be afraid of taking my time. At the time of writing this README, I've spent the last 15 or so years learning the art and discipline of game design. And that includes not being afraid to take the time needed to think things through and learn what I know that I don't know. A rushed game will be a bad game, someone said, and a delayed game will be a better game. My ideas have never been simple, but if I had rushed in, I would have made a lot of terrible games and never understood why they were bad. I would have ignorantly (maybe even arrogantly) reasoned, "My ideas were great!" which might have been true if not for the problem that I didn't understand how to make great ideas into great games. And that takes time.
+
+And lastly, I think my earlier attempts at making Mr Spy and FINN have taught me not to be ashamed of my naive efforts. I was still young as a game developer. I was learning my craft and my tool of choice (Construct 2). I hadn't learned yet how to accomplish the same goals through creative alternatives because I was still thinking very literally with a tool I hadn't really mastered. This is the same lesson I would teach my own students in Sunday School: they're still learning; it's okay to not know everything. I have since learned a lot more about game design (hopefully enough to make even one game in this ambitious trilogy), and so I should take from this time a sense of gratitude that I have had to learn more patience and more humility so I can make a greater game that is so far beyond anything else I've attempted.
