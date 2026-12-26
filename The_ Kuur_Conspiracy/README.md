@@ -61,3 +61,83 @@ Despite their differences, all three adventures share an emphasis on **explorati
 One protagonist investigates. Another fights. The third discovers.
 
 And each has only part of the story.
+
+## Shared Narrative & Worldbuilding
+
+One of my central goals for *The Kuur Conspiracy* is to create an interconnected world where three separate adventures contribute to a larger narrative without sacrificing their individual identities.
+
+Each protagonist has personal objectives, encounters unique challenges, and interprets the world through a different perspective. Although their stories exist within the same continuity, none of them necessarily understands the full significance of the events unfolding around them.
+
+### Interconnected Storytelling
+
+Rather than presenting the trilogy as a traditional sequence of direct sequels, I envision the games as complementary perspectives on a shared series of events.
+
+Certain locations, characters, discoveries, and developments may have significance beyond what is immediately apparent in any single adventure. Something that seems ordinary or inconsequential in one story might carry an entirely different meaning when viewed through another.
+
+These connections are intended to reward attentive players without requiring them to play all three games to understand an individual adventure.
+
+### A Consistent Narrative
+
+The overarching storyline follows a predetermined continuity. While players may have opportunities to approach challenges differently, explore optional areas, or make decisions within their respective games, those choices will not rewrite the established events of another title.
+
+This allows me to develop three distinct gameplay experiences while maintaining consistency across their shared universe.
+
+The challenge will be ensuring that these connections feel natural rather than forced — and that each story contributes something meaningful without simply repeating information players already know.
+
+### Environmental Storytelling
+
+Exploration and environmental storytelling are important elements across all three games, although their applications differ.
+
+In *Mr Spy*, discovering documents, investigating suspicious environments, and observing character behavior help players piece together an unfolding mystery.
+
+In *Anti_Virus*, the changing condition of an interconnected computer system reflects the consequences of an ongoing digital conflict, allowing the environment itself to communicate developments.
+
+In *F.I.N.N.*, ordinary objects, unfamiliar surroundings, and technological discoveries become opportunities for both storytelling and personal growth, revealing as much about the protagonist as the world he inhabits.
+
+Ultimately, I want the larger narrative to emerge through the player's experiences rather than relying exclusively on exposition.
+
+**The individual adventures tell their own stories. The connections between them reveal something greater.**
+
+## Design Philosophy & Creative Challenges
+
+### My Design Philosophy
+
+One of the most important principles guiding *The Kuur Conspiracy* is that each game should offer a distinct experience rather than simply retelling the same adventure with different characters.
+
+Although the games share an overarching narrative, I want their gameplay to reflect the personalities, abilities, and circumstances of their respective protagonists.
+
+*Mr Spy* emphasizes resourcefulness, observation, and clever problem-solving. *Anti_Virus* focuses on fast-paced action, exploration, and managing an interconnected system under constant threat. *F.I.N.N.* approaches the world through curiosity, experimentation, and the discovery of things most people take for granted.
+
+Despite these differences, all three share an important design principle: **the player should feel that understanding the world matters just as much as interacting with it.**
+
+I want players to investigate their surroundings, recognize opportunities, experiment with solutions, and experience the satisfaction of figuring things out for themselves.
+
+### Creative Challenges
+
+**Three Games, One Narrative:** Developing three different games within a shared continuity presents a considerable storytelling challenge. Characters, locations, and events must remain consistent without making any individual adventure dependent upon another.
+
+I also want each game's tone to complement its protagonist. *Mr Spy* incorporates espionage parody and deadpan humor, *Anti_Virus* emphasizes urgency and high-stakes action, and *F.I.N.N.* balances danger with innocence, wonder, and occasionally comical misunderstandings.
+
+Maintaining those distinct personalities while preserving a coherent larger narrative will require careful planning.
+
+**Interconnected Systems:** Each game presents its own technical and design challenges. From security detection and environmental puzzles to reactive computer regions and F.I.N.N.'s proposed resource-management systems, many of the intended mechanics involve multiple systems influencing one another.
+
+The challenge isn't simply getting individual features to function, but ensuring they contribute to an enjoyable, understandable gameplay experience.
+
+**Project Scope:** Perhaps the greatest challenge is the sheer scale of the undertaking.
+
+Each of these games could become a substantial independent project. Developing all three while maintaining their shared narrative introduces additional demands involving documentation, technical experimentation, worldbuilding, asset creation, and long-term planning.
+
+As an independent developer, I recognize that many of these ambitions will require careful prioritization, considerable development time, and potentially collaboration with other creators.
+
+For now, the goal is to continue refining the individual concepts, identifying their essential gameplay foundations, and determining how best to translate these ideas into manageable development projects.
+
+### What I Hope to Accomplish
+
+Beyond creating three enjoyable games, I want *The Kuur Conspiracy* to demonstrate how different gameplay genres can contribute to a cohesive storytelling experience.
+
+I want each game to reward curiosity, encourage creative thinking, and provide players with meaningful opportunities to engage with its world.
+
+And if players finish one adventure, experience another, and suddenly realize that something they previously overlooked had a much greater significance?
+
+That's exactly the kind of discovery I'm hoping to create.
