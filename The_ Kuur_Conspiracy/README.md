@@ -20,7 +20,7 @@ Each game is intended to stand on its own, but experiencing all three should gra
 
 **Genre:** Stealth / Exploration / Puzzle-Platforming
 
-**MORE ABOUT IT: [Mr Spy in Detail](The_Kuur_Conspiracy/Mr_Spy)
+**MORE ABOUT IT: [Mr Spy in Detail](Mr_Spy/)
 
 Marcus Espion, codename Mr Spy, is a trained operative investigating a seemingly ordinary corporate facility concealing something far more sinister.
 
