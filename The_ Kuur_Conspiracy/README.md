@@ -40,7 +40,7 @@ Deep inside a compromised computer system, the Hunter File is the last surviving
 
 **Genre:** Stealth / Exploration / Puzzle Adventure
 
-**MORE ABOUT IT: [F.I.N.N. in Detail](FINN/)
+**MORE ABOUT IT: [F.I.N.N. in Detail](FINN/)**
 
 Originally designed for infiltration and reconnaissance, F.I.N.N. unexpectedly is given the ability to make his own decisions — despite understanding remarkably little about the everyday world.
 
