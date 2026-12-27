@@ -16,7 +16,7 @@ I'm proud to say not only that I could...but *did*!
 
 Originally developed using Construct 2 (with later revisions in Construct 3), the project also gave me the opportunity to assemble and coordinate a small team of collaborators who contributed artwork and music. Together, we brought the game to completion, testing and refining the gameplay along the way.
 
-**PLAY:** [Asteroid Ambush](https://gamejolt.com/games/AsteroidAmbush/641229)
+**PLAY:** [Asteroid Ambush](https://gamejolt.com/games/AsteroidAmbush/641229)  
 READ MORE ABOUT [_Asteroid Ambush_](Asteroid_Ambush/)
 
 ---
