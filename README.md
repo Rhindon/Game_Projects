@@ -16,8 +16,8 @@ I'm proud to say not only that I could...but *did*!
 
 Originally developed using Construct 2 (with later revisions in Construct 3), the project also gave me the opportunity to assemble and coordinate a small team of collaborators who contributed artwork and music. Together, we brought the game to completion, testing and refining the gameplay along the way.
 
-- **PLAY:** [Asteroid Ambush](https://gamejolt.com/games/AsteroidAmbush/641229)
-- **READ all about it:** [Explore _Asteroid Ambush_](Asteroid_Ambush/)
+**PLAY:** [Asteroid Ambush](https://gamejolt.com/games/AsteroidAmbush/641229)
+READ MORE ABOUT [_Asteroid Ambush_](Asteroid_Ambush/)
 
 ---
 
@@ -29,7 +29,7 @@ Three adventures. Three very different heroes. One mystery far greater than any 
 
 *The Kuur Conspiracy* is an interconnected science-fiction trilogy where each game offers its own gameplay style, protagonist, and personal adventure. Experience one story or explore all three to discover how seemingly unrelated events may be connected.  
 
-[Explore _The Kuur Conspiracy_](The_Kuur_Conspiracy/)
+READ MORE ABOUT [_The Kuur Conspiracy_](The_Kuur_Conspiracy/)
 
 ### Mr Spy
 
@@ -44,7 +44,7 @@ Sneak, investigate, improvise, and outwit security using the environment itself.
 The mission: Spy comically.
 Chances for success: Probably.
 
-[Explore _Mr Spy_](The_Kuur_Conspiracy/Mr_Spy/)
+READ MORE ABOUT [_Mr Spy_](The_Kuur_Conspiracy/Mr_Spy/)
 
 ### Anti_Virus
 
@@ -56,7 +56,7 @@ Take control of the Hunter File and fight your way through a sprawling digital w
 
 The system is failing. Turning it off and then on again is not an option.
 
-[Explore _Anti_Virus_](The_Kuur_Conspiracy/Anti_Virus/)
+READ MORE ABOUT [_Anti_Virus_](The_Kuur_Conspiracy/Anti_Virus/)
 
 ### F.I.N.N.: A.I. on the Run
 
@@ -74,7 +74,7 @@ Some discoveries are dangerous. Others are simply...confusing. All of it is awe-
 
 A serious adventure for F.I.N.N. and a light-hearted comedy for us.
 
-[Explore _F.I.N.N._](The_Kuur_Conspiracy/FINN)
+READ MORE ABOUT [_F.I.N.N._](The_Kuur_Conspiracy/FINN)
 
 ---
 
@@ -90,4 +90,4 @@ Cruise through interconnected neighborhoods, discover shortcuts, navigate traffi
 
 Sometimes the journey really is the destination.
 
-[Explore _Sunday Driver_](Sunday_Driver/)
+READ MORE ABOUT [_Sunday Driver_](Sunday_Driver/)
