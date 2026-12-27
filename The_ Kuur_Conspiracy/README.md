@@ -20,7 +20,7 @@ Each game is intended to stand on its own, but experiencing all three should gra
 
 **Genre:** Stealth / Exploration / Puzzle-Platforming
 
-**MORE ABOUT IT: [Mr Spy in Detail](Mr_Spy/)
+**MORE ABOUT IT: [Mr Spy in Detail](Mr_Spy/)**
 
 Marcus Espion, codename Mr Spy, is a trained operative investigating a seemingly ordinary corporate facility concealing something far more sinister.
 
@@ -30,6 +30,8 @@ With his equipment compromised, he must rely on stealth, observation, improvisat
 
 **Genre:** Action Shooter / Nonlinear Exploration / Metroidvania-Inspired Adventure
 
+**MORE ABOUT IT: [Anti_Virus in Detail](Anti_Virus/)**
+
 Deep inside a compromised computer system, the Hunter File is the last surviving anti-virus program fighting an increasingly dangerous digital infection.
 
 *Anti_Virus* combines fast-paced combat with nonlinear exploration and interconnected computer systems. Viruses multiply, conditions change, and decisions made in one region can affect situations elsewhere (and sometimes independent of the player). Players must balance immediate threats against exploration, upgrades, and long-term survival.
@@ -37,6 +39,8 @@ Deep inside a compromised computer system, the Hunter File is the last surviving
 ### F.I.N.N.: A.I. on the Run
 
 **Genre:** Stealth / Exploration / Puzzle Adventure
+
+**MORE ABOUT IT: [F.I.N.N. in Detail](FINN/)
 
 Originally designed for infiltration and reconnaissance, F.I.N.N. unexpectedly is given the ability to make his own decisions — despite understanding remarkably little about the everyday world.
 
